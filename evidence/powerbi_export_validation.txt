@@ -1,0 +1,37 @@
+=================================================================
+POWER BI DATA EXPORT
+=================================================================
+
+Table: fact_sales
+Rows exported: 17988
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\fact_sales.csv
+File size: 3,249,452 bytes
+
+Table: fact_refunds
+Rows exported: 550
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\fact_refunds.csv
+File size: 94,768 bytes
+
+Table: dim_customer
+Rows exported: 1613
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\dim_customer.csv
+File size: 102,243 bytes
+
+Table: dim_product
+Rows exported: 40
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\dim_product.csv
+File size: 3,588 bytes
+
+Table: dim_date
+Rows exported: 730
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\dim_date.csv
+File size: 49,428 bytes
+
+Table: dim_region
+Rows exported: 3
+File: c:\Users\lenka\OneDrive\Desktop\incubyte_assessment\powerbi_data\dim_region.csv
+File size: 71 bytes
+
+=================================================================
+ALL TABLES EXPORTED SUCCESSFULLY
+=================================================================
