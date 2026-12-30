@@ -1,0 +1,44 @@
+=================================================================
+FACT SALES VALIDATION
+=================================================================
+
+1. OVERALL SALES SUMMARY
+ sales_lines  distinct_orders  distinct_customers  distinct_products
+       17988            10323                1584                 40
+
+2. DUPLICATE SALES LINE CHECK
+ duplicate_line_keys
+                   0
+
+3. SALES BY SOURCE, REGION AND CURRENCY
+source_system region currency  sales_lines  transaction_currency_sales  net_sales_inr
+          MKT  India      INR         3571                  7790991.52   7.790992e+06
+          MKT     UK      GBP          879                    20660.50   2.368041e+06
+          WEB  India      INR         6746                 15275835.18   1.527584e+07
+          WEB  India     None           19                    44527.70            NaN
+          WEB     UK      GBP         3309                    81075.05   9.438166e+06
+          WEB     UK     None            8                      166.90            NaN
+          WEB     US      USD         3441                   108402.90   9.175021e+06
+          WEB     US     None           15                      355.76            NaN
+
+4. FX CONVERSION STATUS
+fx_conversion_status  sales_lines  transaction_currency_sales  net_sales_inr
+           CONVERTED         7424                   205327.60   2.098123e+07
+          INR_DIRECT        10317                 23066826.70   2.306683e+07
+        INVALID_RATE           16                      328.19            NaN
+    MISSING_CURRENCY           42                    45050.36            NaN
+ SUSPICIOUS_GBP_RATE          189                     4482.66            NaN
+
+5. INTERNAL TEST ACCOUNT CHECK
+ test_account_lines
+                  0
+
+6. STATUS AND DATE CHECK
+ invalid_status_lines  out_of_scope_date_lines  suspicious_1900_lines  missing_region_lines  missing_currency_lines
+                    0                        0                      0                     0                      42
+
+7. SALES LINE QUALITY CHECK
+ non_positive_quantity_lines  missing_unit_price_lines  missing_discount_lines  lines_without_inr_value
+                           0                         0                       0                      247
+
+FACT SALES VALIDATION COMPLETED

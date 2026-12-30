@@ -1,0 +1,18 @@
+======================================================================
+REFUND EXCLUSION INVESTIGATION
+======================================================================
+
+1. ALL RETURNS CLASSIFIED BY REASON
+      exclusion_reason  return_records  refund_amount_transaction_currency
+ INTERNAL_TEST_ACCOUNT               3                            17917.00
+  INVALID_ORDER_STATUS               8                            23579.26
+MISSING_ORDER_CURRENCY               1                             3477.00
+  MISSING_PARENT_ORDER               6                             5394.00
+    SHOULD_BE_INCLUDED             550                           965982.27
+
+2. RETURNS THAT SHOULD BE INCLUDED BUT ARE MISSING FROM FACT
+Empty DataFrame
+Columns: [return_id, source_system, order_id, return_date, refund_amount, currency, order_status]
+Index: []
+
+REFUND EXCLUSION INVESTIGATION COMPLETED

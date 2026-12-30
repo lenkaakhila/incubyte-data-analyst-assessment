@@ -1,0 +1,43 @@
+=================================================================
+FACT REFUNDS VALIDATION
+=================================================================
+
+1. OVERALL REFUND SUMMARY
+ refund_records  distinct_return_ids  distinct_orders  distinct_customers  distinct_products
+            550                  550              538                 395                 40
+
+2. DUPLICATE RETURN ID CHECK
+ duplicate_return_ids
+                    0
+
+3. REFUNDS BY SOURCE, REGION AND CURRENCY
+source_system region currency  refund_records  transaction_refunds   refunds_inr
+          MKT  India      INR              98            309606.59 309606.590000
+          MKT     UK      GBP              26              2019.99 245283.757372
+          WEB  India      INR             198            644584.46 644584.460000
+          WEB     UK      GBP             107              4059.17 493739.598438
+          WEB     US      USD             121              5712.06 485262.991219
+
+4. REFUNDS BY REASON
+                return_reason  refund_records   refunds_inr
+                 Changed mind             148 643543.143570
+                   Wrong item             138 505145.986697
+          Stale / taste issue             125 456492.321162
+           Damaged in transit             125 387539.808915
+Defective - burr misalignment              14 185756.136685
+
+5. REFUND FX CONVERSION STATUS
+fx_conversion_status  refund_records  transaction_refunds  refunds_inr
+           CONVERTED             250             11750.26 1.224286e+06
+          INR_DIRECT             296            954191.05 9.541911e+05
+ SUSPICIOUS_GBP_RATE               4                40.96          NaN
+
+6. INTERNAL TEST ACCOUNT CHECK
+ test_account_refunds
+                    0
+
+7. DATA QUALITY CHECK
+ out_of_scope_dates  invalid_return_quantities  missing_currency  currency_mismatches  missing_return_reasons
+                  0                          0                 0                    0                       0
+
+FACT REFUNDS VALIDATION COMPLETED

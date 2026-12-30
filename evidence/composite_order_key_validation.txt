@@ -1,0 +1,21 @@
+=================================================================
+COMPOSITE ORDER KEY VALIDATION
+=================================================================
+
+FACT_SALES
+--------------------------------------------------
+Total rows: 17988
+Populated keys: 17988
+Distinct orders: 10323
+Missing keys: 0
+Sample keys: [('MKT|100001',), ('MKT|100002',), ('MKT|100003',), ('MKT|100004',), ('MKT|100006',)]
+
+FACT_REFUNDS
+--------------------------------------------------
+Total rows: 550
+Populated keys: 550
+Distinct orders: 542
+Missing keys: 0
+Sample keys: [('MKT|100012',), ('MKT|100036',), ('MKT|100039',), ('MKT|100069',), ('MKT|100072',)]
+
+Validation completed.

@@ -1,0 +1,40 @@
+=================================================================
+FACT SALES FX SELECTION VALIDATION
+=================================================================
+
+1. LATEST ELIGIBLE TREASURY RATE CHECK
+ foreign_currency_lines  publication_mismatches  rate_date_mismatches
+                   7629                       0                     0
+
+2. FX DATE ELIGIBILITY CHECK
+ future_rate_date_lines  future_publication_lines
+                      0                         0
+
+3. SELECTED FX RATES BY QUALITY
+fx_conversion_status currency fx_rate_date     fx_published_at  fx_rate  affected_sales_lines
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-01 2025-01-01 10:00:00 0.007880                     3
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-02 2025-01-02 10:00:00 0.007864                     7
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-03 2025-01-03 10:00:00 0.007884                    18
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-06 2025-01-06 10:00:00 0.007903                     6
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-07 2025-01-07 10:00:00 0.007922                     7
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-08 2025-01-08 10:00:00 0.007921                     2
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-09 2025-01-09 10:00:00 0.007969                     9
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-10 2025-01-10 10:00:00 0.007982                    19
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-13 2025-01-13 10:00:00 0.008011                     2
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-14 2025-01-14 10:00:00 0.008028                     4
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-15 2025-01-15 10:00:00 0.008037                     6
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-16 2025-01-16 10:00:00 0.008032                     5
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-17 2025-01-17 16:00:00 0.008036                    24
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-20 2025-01-20 10:00:00 0.008021                     2
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-22 2025-01-22 10:00:00 0.007987                     4
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-23 2025-01-23 10:00:00 0.008043                     3
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-24 2025-01-24 10:00:00 0.008022                    18
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-27 2025-01-27 10:00:00 0.007991                     7
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-28 2025-01-28 16:00:00 0.008032                     9
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-29 2025-01-29 10:00:00 0.008055                     9
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-30 2025-01-30 10:00:00 0.008036                    13
+ SUSPICIOUS_GBP_RATE      GBP   2025-01-31 2025-01-31 10:00:00 0.008076                    12
+        INVALID_RATE      USD   2024-04-02 2024-04-02 10:00:00 0.000000                     1
+        INVALID_RATE      USD   2025-12-19 2025-12-19 10:00:00 0.000000                    15
+
+FX SELECTION VALIDATION COMPLETED

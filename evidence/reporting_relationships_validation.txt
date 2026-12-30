@@ -1,0 +1,55 @@
+===========================================================================
+FACT-TO-DIMENSION RELATIONSHIP VALIDATION
+===========================================================================
+
+fact_sales -> dim_customer
+Join: customer_id -> customer_id
+Fact rows: 17988
+Unmatched rows: 0
+Status: PASS
+
+fact_sales -> dim_product
+Join: product_sku -> product_sku
+Fact rows: 17988
+Unmatched rows: 0
+Status: PASS
+
+fact_sales -> dim_date
+Join: order_date_ist -> calendar_date
+Fact rows: 17988
+Unmatched rows: 0
+Status: PASS
+
+fact_sales -> dim_region
+Join: region -> region_code
+Fact rows: 17988
+Unmatched rows: 0
+Status: PASS
+
+fact_refunds -> dim_customer
+Join: customer_id -> customer_id
+Fact rows: 550
+Unmatched rows: 0
+Status: PASS
+
+fact_refunds -> dim_product
+Join: product_sku -> product_sku
+Fact rows: 550
+Unmatched rows: 0
+Status: PASS
+
+fact_refunds -> dim_date
+Join: return_date -> calendar_date
+Fact rows: 550
+Unmatched rows: 0
+Status: PASS
+
+fact_refunds -> dim_region
+Join: region -> region_code
+Fact rows: 550
+Unmatched rows: 0
+Status: PASS
+
+===========================================================================
+OVERALL RESULT: PASS
+===========================================================================

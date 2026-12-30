@@ -1,0 +1,37 @@
+=================================================================
+REPORTING DIMENSIONS VALIDATION
+=================================================================
+
+DIM_CUSTOMER
+--------------------------------------------------
+Total rows: 1613
+Duplicate keys: 0
+Null keys: 0
+
+DIM_PRODUCT
+--------------------------------------------------
+Total rows: 40
+Duplicate keys: 0
+Null keys: 0
+
+DIM_DATE
+--------------------------------------------------
+Total rows: 730
+Duplicate keys: 0
+Null keys: 0
+
+DIM_REGION
+--------------------------------------------------
+Total rows: 3
+Duplicate keys: 0
+Null keys: 0
+
+DATE DIMENSION RANGE
+--------------------------------------------------
+(datetime.date(2024, 4, 1), datetime.date(2026, 3, 31))
+
+REGION DIMENSION VALUES
+--------------------------------------------------
+[('IN', 'India'), ('UK', 'United Kingdom'), ('US', 'United States')]
+
+Validation completed.
